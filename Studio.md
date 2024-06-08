@@ -1,6 +1,6 @@
 The Studio is a block which lets you create custom paintings. It can be created by throwing an Egg at a vanilla painting, which grants the "True Tempera Paint" advancement.
 
-## Menu
+# Menu
 You can open the Studio's menu by right-clicking with an empty hand. This gives you a Brush, which lets you interact with the menu by moving your cursor and right-clicking. The menu that opens is shown below.
 
 <p align="center">
@@ -25,3 +25,10 @@ Left to the canvas sits the colour picker. Here you can choose a colour in [HSV 
 To the right of the canvas sits the tools menu. Here you can select the tool that is applied when you click the canvas. The available tools are:
 * Pen: Places pixels on the canvas. You can select the brush size on the right half of the tool menu.
 * Eyedropper: This chooses the colour at the clicked pixel as the selected colour.
+
+
+# Files
+All information about your custom paintings is stored in a global, per-player database. This means that once you save your painting to a file, you can safely break the Studio, place it down somewhere else, and find your file again. Each file is identified by a unique filename, so it is not possible to give two paintings the same name. Two different players can both have a file with the same name, however.
+
+### Technical information
+The database is saved in the `mcpaint:database` [command storage](https://minecraft.wiki/w/Command_storage_format). It's probably not a good idea to look at it with `/data get`, as your game will crash from the massive amount of text. Instead, you can look at all player's files using `/function mcpaint:_/inspect_database`.

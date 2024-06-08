@@ -1,0 +1,1 @@
+The Studio is a block which lets you create custom paintings.

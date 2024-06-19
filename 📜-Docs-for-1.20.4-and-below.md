@@ -1,4 +1,6 @@
-$$\text{\textcolor{red}{\textbf{This page describes an outdated version. For up-to-date documentation, go back to the Home page.}}}$$
+> [!CAUTION]
+> This page describes an outdated version. For up-to-date documentation, go back to the [[Home]] page.
+
 
 Welcome to the world of **MC Paint**!
 

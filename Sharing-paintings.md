@@ -1,6 +1,3 @@
-> [!NOTE]
-> This page describes unreleased features.
-
 MC Paint allows you to share paintings between worlds by encoding the data in a [base64](https://en.wikipedia.org/wiki/Base64) text format that can be copied and shared freely. This feature was added in MC Paint v1.2.
 
 ## Encoding paintings into base64

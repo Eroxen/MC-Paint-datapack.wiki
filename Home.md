@@ -20,3 +20,9 @@ To view a list of all blocks and items added by MC Paint, check out the [[Additi
 <br>
 <em>What mysteries unfold in this treacherous swamp?</em>
 </p>
+
+<p align="center">
+<img src="https://github.com/Eroxen/MC-Paint-datapack/blob/wiki_assets/img/lang_support.png?raw=true" alt="Language support" width="400"/>
+<br>
+<em>You can use MC Paint in 5 different languages!</em>
+</p>

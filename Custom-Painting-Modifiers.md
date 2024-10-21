@@ -17,3 +17,16 @@ When a Custom Painting is placed down in the world, you can apply several modifi
 | <img src="https://github.com/Eroxen/MC-Paint-datapack/blob/wiki_assets/vanilla/items/paper.png?raw=true" alt="Paper" width="50"/> | Copies (while sneaking) or pastes (while not sneaking) all the settings of a custom painting. | ❌ | v1.0 |
 | <img src="https://github.com/Eroxen/MC-Paint-datapack/blob/wiki_assets/vanilla/blocks/ice.png?raw=true" alt="Ice" width="50"/> | Changes the transparency of the painting ink. Hold sneak to reverse direction. Please note that transparent Text Displays are kinda buggy in vanilla Minecraft, as most entities do not render behind them. This includes the painting background, which may look weird. | ❌ | v1.3 |
 | <img src="https://github.com/Eroxen/MC-Paint-datapack/blob/wiki_assets/vanilla/items/compass.png?raw=true" alt="Compass" width="50"/> | Rolls the painting over by 22.5°. Hold sneak to reverse direction. | ❌ | v1.3 |
+| <img src="https://github.com/Eroxen/MC-Paint-datapack/blob/wiki_assets/vanilla/items/spyglass.png?raw=true" alt="Spyglass" width="50"/> | Changes the view range of the painting. For exact numbers, see the table below. | ❌ | v1.4 |
+
+
+### View Range
+The actual distance you can see a painting from depend on your [Entity Distance setting](https://minecraft.wiki/w/Options#Video_Settings). These numbers reflect the view range at the default setting (100%).
+| Setting | Background visible from | Ink visible from |
+|:----:|:----:|:----:|
+| short | 39 blocks | 24 blocks |
+| normal | 72 blocks | 48 blocks |
+| far | 145 blocks | 96 blocks |
+| very far | 290 blocks* | 192 blocks* |
+
+\* entity distance may be cut off by your render distance

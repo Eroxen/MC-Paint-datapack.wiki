@@ -21,12 +21,10 @@ When a Custom Painting is placed down in the world, you can apply several modifi
 
 
 ### View Range
-The actual distance you can see a painting from depend on your [Entity Distance setting](https://minecraft.wiki/w/Options#Video_Settings). These numbers reflect the view range at the default setting (100%).
+The actual distance you can see a painting from depends on your [Entity Distance and Render Distance settings](https://minecraft.wiki/w/Options#Video_Settings). These numbers reflect the view range at the default Entity Distance (100%) and a Render Distance of 15 chunks.
 | Setting | Background visible from | Ink visible from |
 |:----:|:----:|:----:|
 | short | 39 blocks | 24 blocks |
 | normal | 72 blocks | 48 blocks |
 | far | 145 blocks | 96 blocks |
-| very far | 290 blocks* | 192 blocks* |
-
-\* entity distance may be cut off by your render distance
+| very far | 160 blocks | 160 blocks |

@@ -2,7 +2,7 @@
 <img src="https://github.com/Eroxen/MC-Paint-datapack/blob/wiki_assets/clips/easels.gif?raw=true" alt="Easels" width="600"/>
 </p>
 
-The Easel is an entity which lets do display custom paintings. Simply right-click the Easel with a custom painting to add it to the Easel, and left-click to remove it. Some [[Custom Painting Modifiers]] will also work for paintings on the easel, as long as you applied them to the painting before putting it on the Easel. You cannot modify paintings while they are on the Easel.
+The Easel is an entity which lets you display custom paintings. Simply right-click the Easel with a custom painting to add it to the Easel, and left-click to remove it. Some [[Custom Painting Modifiers]] will also work for paintings on the easel, as long as you applied them to the painting before putting it on the Easel. You cannot modify paintings while they are on the Easel.
 
 Easels are affected by gravity, and can be moved by regular means of moving entities such as water streams, pistons, explosions etc. If you place an Easel next to an empty minecart, it will ride the minecart. This allows for all kinds of contraptions, such as painting piston doors, swappable decorations, and anything else you can imagine!
 
